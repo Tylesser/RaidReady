@@ -1,0 +1,26 @@
+# Tylesser - Raid Ready
+
+Raid help for WoW Forever's raids (started 2026-12-10, the user's "do all" of the raid ideas after the raids opened
+on 2026-12-09). **WoW Forever only** (Interface 16001), like Codex. Workspace conventions in `E:/Games/Wow/CLAUDE.md`.
+
+- **Raid.lua, RaidNotes.lua, RaidCheck.lua, RaidBags.lua, RaidLootData.lua (generated: tools/data/raid_loot.py),
+  RaidLoot.lua, RaidTimers.lua, RaidWindow.lua are Codex's `Modules/Raid` files byte for byte, RaidLocales.lua is
+  Codex's `Locales/RaidLocales.lua`** (`rr_test.lua` checks). Change one and copy it to the other. They read their
+  host from `ns.raid` (C): `Settings`, `Data`, `Say`, `Scalable`, `Panel`, `Inset`, `Heading`, `Text`, `Color`,
+  `Button`, `CloseButton`, `OpenOptions`, `FRAME`. Here `Host.lua` (RaidReadyDB: `settings`, `data`, `panelScale`;
+  start at PLAYER_LOGIN); in Codex `Modules/Raid/Host.lua`. Design notes and Forever facts are in the files' headers
+  and in Codex's CLAUDE.md (Modules/Raid).
+- **One copy runs.** Codex's module has `standalone = "RaidReady"`: while this addon is loaded Codex leaves the job
+  to it. If the player forces Codex's copy on, `TylesserCodex.RaidModuleOn()` is true at PLAYER_LOGIN and Raid Ready
+  stays idle; `/raidready` and the compartment then open Codex's window (`TylesserCodex.ShowRaidWindow`).
+- Notes, the raid check ("1:Q" / "1:S:...") and the break bar ("1:B:<s>") go between Raid Ready and Codex through
+  the same addon message prefix `TylesserRaid`. Grown on 2026-12-10 (the user: "not enough features to be an addon",
+  then "grow it first"): raid check, bags per raid, loot wish list with the raids' loot, pull / break timers.
+- Options.lua: the settings page (one switch per part, the same choices as Codex's Page.lua), compartment, `/raidready`
+  (`/rready`): window, `options`, `status`, `feedback`. Texts in Locales.lua (5 languages).
+- Icon: `branding/source/icons.js` (the raid tile: crossed swords, a gold shield with a flame). On 2026-12-10 the
+  resvg package was gone from the temp folder, so the SVG was written by icons.js and turned into PNG / Icon.tga
+  with a headless Edge screenshot (transparent background) and Pillow; with resvg installed, `node icons.js` does it all.
+- Tests: `node run.js rr_test.lua E:/Games/Wow/Addons/RaidReady` (this addon) and `codex_raid_test.lua` (the feature).
+- Not yet published (2026-12-10): no GitHub repo, CurseForge or Wago project yet; the .toc lacks `X-Curse-Project-ID`
+  and `X-Wago-ID` until they exist.

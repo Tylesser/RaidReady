@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: Tylesser - Raid Ready
+## Notes: Every character's raid lockouts and Onyxia attunement, your numbers per boss against last week, and boss notes that show at the pull. For WoW Forever.
+## Author: Tylesser
+## Version: @project-version@
+## SavedVariables: RaidReadyDB, TylesserTheme
+## IconTexture: Interface\AddOns\RaidReady\Media\Icon
+## X-License: MIT
+## X-Website: https://tylesser.com/raidready/
+
+Tylesser.lua
+Locales.lua
+RaidLocales.lua
+Host.lua
+Raid.lua
+RaidNotes.lua
+RaidCheck.lua
+RaidBags.lua
+RaidLootData.lua
+RaidLoot.lua
+RaidTimers.lua
+RaidWindow.lua
+Options.lua
