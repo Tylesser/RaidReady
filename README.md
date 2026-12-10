@@ -18,7 +18,6 @@ It is also a module of [Tylesser - Codex](https://tylesser.com/codex/) (Codex's 
 - **Boss notes**: write a note for a boss or a whole raid. A boss's note shows in a small box when the fight starts and
   goes away after it; a raid's note shows when you come in. The raid leader and assistants can **send their notes** to
   everyone in the group with Raid Ready or Codex. Nothing is ever sent without your click.
-
 - **Raid check** (for the leader): **Ask the group** (or a ready check) fills a table with everyone's Onyxia
   attunement, what they are saved to, their most worn gear piece, fire resistance, flask and food. It comes from
   group members running Raid Ready or Codex (the game doesn't give an addon these for other players); the others

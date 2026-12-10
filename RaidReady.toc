@@ -6,6 +6,8 @@
 ## SavedVariables: RaidReadyDB, TylesserTheme
 ## IconTexture: Interface\AddOns\RaidReady\Media\Icon
 ## X-License: MIT
+## X-Curse-Project-ID: 1866082
+## X-Wago-ID: ZKbqmw61
 ## X-Website: https://tylesser.com/raidready/
 
 Tylesser.lua

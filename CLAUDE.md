@@ -22,5 +22,6 @@ on 2026-12-09). **WoW Forever only** (Interface 16001), like Codex. Workspace co
   resvg package was gone from the temp folder, so the SVG was written by icons.js and turned into PNG / Icon.tga
   with a headless Edge screenshot (transparent background) and Pillow; with resvg installed, `node icons.js` does it all.
 - Tests: `node run.js rr_test.lua E:/Games/Wow/Addons/RaidReady` (this addon) and `codex_raid_test.lua` (the feature).
-- Not yet published (2026-12-10): no GitHub repo, CurseForge or Wago project yet; the .toc lacks `X-Curse-Project-ID`
-  and `X-Wago-ID` until they exist.
+- Published 2026-12-10 (the user's "create project you self"): GitHub Tylesser/RaidReady, CurseForge 1866082
+  (main category Boss Encounters, MIT, comments on, BuyMeACoffee), Wago ZKbqmw61 (slug tylesser-raid-ready, Boss
+  Encounters).
