@@ -14,7 +14,9 @@ It is also a module of [Tylesser - Codex](https://tylesser.com/codex/) (Codex's 
 - **A line at the raid's door**: when you come in, whether you are saved there this week and how many bosses are
   down, and in Onyxia's Lair your fire resistance.
 - **Your numbers per boss**: after each kill, one chat line with your damage (or healing) per second from the game's
-  own damage meter, compared with last week or your best. The window keeps six weeks, with kills and wipes.
+  own damage meter, compared with last week or your best. The window keeps six weeks, with kills and wipes. When
+  Blizzard tuned a raid between the two weeks (Barrow Deeps and Hyjal Summit on 2026-12-10), the line and the window
+  say so: a jump may be the nerf, not your play.
 - **Boss notes**: write a note for a boss or a whole raid. A boss's note shows in a small box when the fight starts and
   goes away after it; a raid's note shows when you come in. The raid leader and assistants can **send their notes** to
   everyone in the group with Raid Ready or Codex. Nothing is ever sent without your click.

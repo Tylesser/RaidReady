@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- Your numbers per boss are marked when Blizzard tuned the raid since last week (Barrow Deeps and Hyjal Summit on 2026-12-10), so a nerf doesn't read as better play.
+
 ## 1.0.0
 
 - First version: every character's raid lockouts and Onyxia attunement in one window, a line at the raid's door (saved bosses, your fire resistance in Onyxia's Lair), your damage or healing per boss against last week from the game's damage meter, and boss notes that show when the fight starts and can be sent to the group.
