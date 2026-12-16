@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- the "tuned" mark on your numbers per boss now knows Blizzard's later raid changes too: Hyjal Summit on 2026-12-11, Barrow Deeps and Hyjal Summit on 2026-12-15.
+
 ## 1.1.0
 
 - Your numbers per boss are marked when Blizzard tuned the raid since last week (Barrow Deeps and Hyjal Summit on 2026-12-10), so a nerf doesn't read as better play.
