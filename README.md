@@ -31,6 +31,7 @@ It is also a module of [Tylesser - Codex](https://tylesser.com/codex/) (Codex's 
   raid warning sound. Items you own are marked "got it".
 - **Pull and break timers**: **Pull** starts the game's own countdown (everyone sees it); **Break** shows a 5-minute
   bar for everyone in the group with Raid Ready or Codex.
+- **Dungeon and raid runs**: every run is recorded (time inside, deaths, XP, money, bosses killed and your loot) in the **Runs** tab (`/raidready runs`), with the best and average time per instance, totals and a history (right-click a run to remove it). A small panel shows the run while you're inside. When you go into a new instance, a chat line says how many new instances your characters entered in the last hour and when the oldest leaves the count, since the game limits how many you may enter in a while. Each part has its own switch in the options.
 
 The addon writes no tactics of its own: the new raids' bosses are new, and the notes are yours. The raids' loot
 lists come from wowtbc.gg's Forever loot tables; item names and stats come from your game.

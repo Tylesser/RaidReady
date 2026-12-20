@@ -21,5 +21,6 @@ RaidBags.lua
 RaidLootData.lua
 RaidLoot.lua
 RaidTimers.lua
+RaidRuns.lua
 RaidWindow.lua
 Options.lua

@@ -25,3 +25,8 @@ on 2026-12-09). **WoW Forever only** (Interface 16001), like Codex. Workspace co
 - Published 2026-12-10 (the user's "create project you self"): GitHub Tylesser/RaidReady, CurseForge 1866082
   (main category Boss Encounters, MIT, comments on, BuyMeACoffee), Wago ZKbqmw61 (slug tylesser-raid-ready, Boss
   Encounters).
+- `RaidRuns.lua` (2026-12-20, twin of Codex Modules/Raid/RaidRuns.lua, byte for byte): every dungeon/raid run
+  (`raidData.runs`: `list` (200 kept), `hour`, `refused`; `runPos`), copies told apart by creature GUIDs (only when
+  readable, out of combat); "instances this hour" counts new instances in the last hour with neutral wording (the
+  game's TRANSFER_ABORT_TOO_MANY_INSTANCES names no number); Runs tab and live panel (`RaidReadyRun` / `CodexRaidRun`,
+  gamepad false). Settings `runs`, `hourLine`, `runPanel`. Untested in game.

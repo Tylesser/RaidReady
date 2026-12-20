@@ -20,7 +20,7 @@ T.Translations("deDE", {
   ["/raidready options: the options."] = "/raidready options: die Optionen.",
   ["Share your raid status with the group"] = "Deinen Schlachtzugsstatus mit der Gruppe teilen",
   ["When the leader asks (Raid check) or at a ready check, your attunement, lockouts, gear durability, fire resistance, flask and food go to the group's Raid Ready and Codex users."] = "Wenn der Leiter fragt (Schlachtzugscheck) oder bei einem Bereitschaftscheck gehen deine Einstimmung, Sperren, Haltbarkeit der Ausrüstung, Feuerresistenz, Fläschchen und Essen an die Raid-Ready- und Codex-Nutzer der Gruppe.",
-  ["/raidready opens the raid window. /raidready pull [seconds], break [minutes], check, bags, wish, want <item link>, options, status, feedback."] = "/raidready öffnet das Schlachtzugsfenster. /raidready pull [Sekunden], break [Minuten], check, bags, wish, want <Gegenstandslink>, options, status, feedback.",
+  ["/raidready opens the raid window. /raidready pull [seconds], break [minutes], check, bags, wish, runs, want <item link>, options, status, feedback."] = "/raidready öffnet das Schlachtzugsfenster. /raidready pull [Sekunden], break [Minuten], check, bags, wish, runs, want <Gegenstandslink>, options, status, feedback.",
 })
 
 T.Translations("frFR", {
@@ -40,7 +40,7 @@ T.Translations("frFR", {
   ["/raidready options: the options."] = "/raidready options : les options.",
   ["Share your raid status with the group"] = "Partager votre état de raid avec le groupe",
   ["When the leader asks (Raid check) or at a ready check, your attunement, lockouts, gear durability, fire resistance, flask and food go to the group's Raid Ready and Codex users."] = "Quand le chef demande (Vérification du raid) ou lors d'un appel, votre accès, vos sauvegardes, la durabilité de votre équipement, votre résistance au Feu, votre flacon et votre nourriture sont envoyés aux utilisateurs de Raid Ready et de Codex du groupe.",
-  ["/raidready opens the raid window. /raidready pull [seconds], break [minutes], check, bags, wish, want <item link>, options, status, feedback."] = "/raidready ouvre la fenêtre des raids. /raidready pull [secondes], break [minutes], check, bags, wish, want <lien d'objet>, options, status, feedback.",
+  ["/raidready opens the raid window. /raidready pull [seconds], break [minutes], check, bags, wish, runs, want <item link>, options, status, feedback."] = "/raidready ouvre la fenêtre des raids. /raidready pull [secondes], break [minutes], check, bags, wish, runs, want <lien d'objet>, options, status, feedback.",
 })
 
 T.Translations("esES", {
@@ -60,7 +60,7 @@ T.Translations("esES", {
   ["/raidready options: the options."] = "/raidready options: las opciones.",
   ["Share your raid status with the group"] = "Compartir tu estado de banda con el grupo",
   ["When the leader asks (Raid check) or at a ready check, your attunement, lockouts, gear durability, fire resistance, flask and food go to the group's Raid Ready and Codex users."] = "Cuando el líder pregunta (Revisión de banda) o en una comprobación de listos, tu armonización, registros, durabilidad del equipo, resistencia al Fuego, frasco y comida llegan a los usuarios de Raid Ready y Codex del grupo.",
-  ["/raidready opens the raid window. /raidready pull [seconds], break [minutes], check, bags, wish, want <item link>, options, status, feedback."] = "/raidready abre la ventana de bandas. /raidready pull [segundos], break [minutos], check, bags, wish, want <enlace de objeto>, options, status, feedback.",
+  ["/raidready opens the raid window. /raidready pull [seconds], break [minutes], check, bags, wish, runs, want <item link>, options, status, feedback."] = "/raidready abre la ventana de bandas. /raidready pull [segundos], break [minutos], check, bags, wish, runs, want <enlace de objeto>, options, status, feedback.",
 })
 
 T.Translations("ruRU", {
@@ -80,7 +80,7 @@ T.Translations("ruRU", {
   ["/raidready options: the options."] = "/raidready options: настройки.",
   ["Share your raid status with the group"] = "Делиться своим рейдовым статусом с группой",
   ["When the leader asks (Raid check) or at a ready check, your attunement, lockouts, gear durability, fire resistance, flask and food go to the group's Raid Ready and Codex users."] = "Когда лидер спрашивает (проверка рейда) или при проверке готовности, ваш доступ, сохранения, прочность снаряжения, сопротивление огню, настой и еда уходят пользователям Raid Ready и Codex в группе.",
-  ["/raidready opens the raid window. /raidready pull [seconds], break [minutes], check, bags, wish, want <item link>, options, status, feedback."] = "/raidready открывает окно рейдов. /raidready pull [секунды], break [минуты], check, bags, wish, want <ссылка на предмет>, options, status, feedback.",
+  ["/raidready opens the raid window. /raidready pull [seconds], break [minutes], check, bags, wish, runs, want <item link>, options, status, feedback."] = "/raidready открывает окно рейдов. /raidready pull [секунды], break [минуты], check, bags, wish, runs, want <ссылка на предмет>, options, status, feedback.",
 })
 
 T.Translations("ptBR", {
@@ -100,5 +100,5 @@ T.Translations("ptBR", {
   ["/raidready options: the options."] = "/raidready options: as opções.",
   ["Share your raid status with the group"] = "Compartilhar seu status de raide com o grupo",
   ["When the leader asks (Raid check) or at a ready check, your attunement, lockouts, gear durability, fire resistance, flask and food go to the group's Raid Ready and Codex users."] = "Quando o líder pergunta (Checagem da raide) ou numa checagem de prontidão, sua sintonização, vínculos, durabilidade do equipamento, resistência a Fogo, frasco e comida vão para os usuários de Raid Ready e Codex do grupo.",
-  ["/raidready opens the raid window. /raidready pull [seconds], break [minutes], check, bags, wish, want <item link>, options, status, feedback."] = "/raidready abre a janela de raides. /raidready pull [segundos], break [minutos], check, bags, wish, want <link do item>, options, status, feedback.",
+  ["/raidready opens the raid window. /raidready pull [seconds], break [minutes], check, bags, wish, runs, want <item link>, options, status, feedback."] = "/raidready abre a janela de raides. /raidready pull [segundos], break [minutos], check, bags, wish, runs, want <link do item>, options, status, feedback.",
 })

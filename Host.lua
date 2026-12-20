@@ -15,7 +15,8 @@ C.BRAND = "Raid Ready"
 C.COMMAND = "/raidready"
 C.FRAME = "RaidReady" -- the window RaidReadyWindow, the note RaidReadyNote, the editor RaidReadyEditor
 
-local SETTINGS = { door = true, results = true, notes = true, accept = true, share = true }
+local SETTINGS = { door = true, results = true, notes = true, accept = true, share = true, runs = true, hourLine = true,
+  runPanel = true }
 
 local function DB()
   if type(RaidReadyDB) ~= "table" then
@@ -45,12 +46,12 @@ function C.Say(text)
   print(ns.PREFIX .. text)
 end
 
-function C.Scalable(frame, id)
+function C.Scalable(frame, id, opts)
   local db = DB()
   if type(db.panelScale) ~= "table" then
     db.panelScale = {}
   end
-  return T.Scalable(frame, id, db.panelScale)
+  return T.Scalable(frame, id, db.panelScale, opts)
 end
 
 -- The look: Tylesser.lua's widgets in the shared theme (T.GOLD and the other colour tables follow it).

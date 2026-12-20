@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+
+- Runs: every dungeon and raid run is recorded (time, deaths, XP, money, bosses, your loot) in a new Runs tab with best and average times, totals and history; a small live panel while inside; how many new instances you entered in the last hour, in chat and in the window (`/raidready runs`).
+
 ## 1.1.2
 
 - Raids: Blizzard's tuning of 16 and 17 December is marked (Barrow Deeps, Hyjal Summit and, for the first time, Onyxia's Lair), so numbers from before and after it aren't compared without a note.

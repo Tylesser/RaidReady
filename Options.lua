@@ -21,6 +21,12 @@ local PARTS = {
     info = L["When the leader asks (Raid check) or at a ready check, your attunement, lockouts, gear durability, fire resistance, flask and food go to the group's Raid Ready and Codex users."] },
   { key = "accept", label = L["Take notes the raid leader sends"],
     info = L["The group's leader and assistants can send their notes to everyone with Codex or Raid Ready. They show under your own."] },
+  { key = "runs", label = L["Record dungeon and raid runs"],
+    info = L["Every dungeon or raid you go into: time inside, deaths, XP, money, bosses and your loot, in the window's Runs tab with best and average times."] },
+  { key = "hourLine", label = L["Instances this hour in chat"],
+    info = L["When you go into a new instance, one chat line with how many new instances your characters entered in the last hour and when the oldest leaves the count."] },
+  { key = "runPanel", label = L["Show the run panel inside"],
+    info = L["A small panel with the run's time, bosses, deaths, XP and money while you are in a dungeon or raid. Drag to move, Alt-drag a corner to resize; its close button hides it for that run."] },
 }
 
 local function Label(parent, text, small)
@@ -50,7 +56,7 @@ local function Build()
   view = {}
   local content = CreateFrame("Frame", nil, panel)
   content:SetPoint("TOPLEFT", panel, "TOPLEFT", 24, T.OPTIONS_TOP)
-  content:SetSize(WIDTH, 420)
+  content:SetSize(WIDTH, 600)
   view.status = Label(content, "", true)
   view.status:SetTextColor(T.MUTED[1], T.MUTED[2], T.MUTED[3])
   view.status:SetPoint("TOPLEFT", 0, 0)
@@ -68,9 +74,12 @@ local function Build()
   local anchor = view.open
   for index, part in ipairs(PARTS) do
     local check = T.Check(content, part.label)
-    check:SetPoint("TOPLEFT", anchor, index == 1 and "BOTTOMLEFT" or "BOTTOMLEFT", 0, index == 1 and -16 or -26)
+    check:SetPoint("TOPLEFT", anchor, "BOTTOMLEFT", index == 1 and 0 or -26, index == 1 and -16 or -8)
     check:SetScript("OnClick", function(self)
       C.Settings()[part.key] = self:GetChecked() and true or false
+      if C.started and C.CheckRun and (part.key == "runs" or part.key == "runPanel") then
+        C.CheckRun(true) -- starts, ends or shows the run now, not at the next zone change
+      end
       Refresh()
     end)
     local info = Label(content, part.info, true)
@@ -79,7 +88,7 @@ local function Build()
     info:SetWidth(WIDTH - 30)
     info:SetWordWrap(true)
     view.checks[part.key] = check
-    anchor = check
+    anchor = info -- (the next switch under this one's text, however many lines it takes)
   end
   Refresh()
 end
@@ -140,6 +149,6 @@ SlashCmdList.TYLESSERRAIDREADY = function(msg)
   elseif C.started and C.Command(text) then
     return
   else
-    C.Say(L["/raidready opens the raid window. /raidready pull [seconds], break [minutes], check, bags, wish, want <item link>, options, status, feedback."])
+    C.Say(L["/raidready opens the raid window. /raidready pull [seconds], break [minutes], check, bags, wish, runs, want <item link>, options, status, feedback."])
   end
 end
