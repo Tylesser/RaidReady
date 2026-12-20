@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2
+
+- Raids: Blizzard's tuning of 16 and 17 December is marked (Barrow Deeps, Hyjal Summit and, for the first time, Onyxia's Lair), so numbers from before and after it aren't compared without a note.
+
 ## 1.1.1
 
 - the "tuned" mark on your numbers per boss now knows Blizzard's later raid changes too: Hyjal Summit on 2026-12-11, Barrow Deeps and Hyjal Summit on 2026-12-15.
