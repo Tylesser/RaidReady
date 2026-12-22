@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- Since the game's update of 20 November it can leave out your realm's name, and one character could be saved twice. Each character now has one record; lockouts, results and runs already saved are joined, with nothing lost. An alt's records may join when you next play it.
+
 ## 1.2.0
 
 - Runs: every dungeon and raid run is recorded (time, deaths, XP, money, bosses, your loot) in a new Runs tab with best and average times, totals and history; a small live panel while inside; how many new instances you entered in the last hour, in chat and in the window (`/raidready runs`).
