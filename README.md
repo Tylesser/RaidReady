@@ -9,6 +9,10 @@ It is also a module of [Tylesser - Codex](https://tylesser.com/codex/) (Codex's 
 
 - **Lockouts for all your characters**: bosses down this week in each raid ("4/13"), with the reset time. Hover a
   raid to see which bosses are down. Other characters show as of their last login.
+- **Dungeon lockouts**: which dungeons each character is locked to, how many bosses are down and when they open again,
+  for Hardcore (it opens in February 2027 with dungeon lockouts of at least 24 hours below level 60). The list comes from
+  the game's own saved instances. Should the game list none for a Hardcore character, the dungeons you entered in the last
+  24 hours show instead, marked as not confirmed.
 - **Onyxia's attunement**: the step of the Drakefire Amulet chain each character is at, for Alliance and Horde. For
   the character you play, the next quest and where to get it, with **Track** when it is in your quest log.
 - **A line at the raid's door**: when you come in, whether you are saved there this week and how many bosses are

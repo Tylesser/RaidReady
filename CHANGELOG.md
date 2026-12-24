@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0
+
+- Dungeon lockouts: which dungeons each character is locked to, the bosses down and when they open again, ready for Hardcore. If the game lists no lockout for a Hardcore character, the dungeons entered in the last 24 hours show, marked as not confirmed.
+
 ## 1.2.1
 
 - Since the game's update of 20 November it can leave out your realm's name, and one character could be saved twice. Each character now has one record; lockouts, results and runs already saved are joined, with nothing lost. An alt's records may join when you next play it.
